@@ -1,0 +1,36 @@
+{
+  "name": "mcp-ae",
+  "version": "1.0.0",
+  "description": "MCP server for Adobe After Effects — project management, compositions, layers, keyframes, rendering, and batch processing",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-ae": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "watch": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "after-effects",
+    "adobe",
+    "video",
+    "composition",
+    "automation"
+  ]
+}
