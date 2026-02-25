@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "after-effects": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "AE_BRIDGE_MODE": "auto",
+        "AE_RENDER_PATH": ""
+      }
+    }
+  }
+}
